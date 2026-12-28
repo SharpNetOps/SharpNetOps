@@ -10,12 +10,12 @@
   <g font-family="DejaVu Sans Mono, Liberation Mono, Courier New, monospace" font-size="13">
     <text x="17" y="21" fill="#b9f8e9" font-weight="bold">SHARPNETOPS / CONSOLE</text>
     <text x="883" y="21" fill="#9abbb8" text-anchor="end">TTY 01  ::  UTF-8</text>
-    <text x="24" y="57" fill="#64d8bd">sharpnetops@localhost:~$ <tspan fill="#d9e7e4">fastfetch --profile</tspan></text>
+    <text x="24" y="57" fill="#64d8bd">sharpnetops@localhost:~$ <tspan fill="#d9e7e4"></tspan></text>
     <text x="24" y="107" fill="#86f2d5" font-size="41" font-weight="bold" letter-spacing="-2">SharpNetOps</text>
     <rect x="282" y="75" width="20" height="37" fill="#86f2d5" opacity=".9">
       <animate attributeName="opacity" values=".9;.9;0;0;.9" keyTimes="0;.48;.5;.98;1" dur="1.6s" repeatCount="indefinite"/>
     </rect>
-    <text x="25" y="134" fill="#acbfbe" font-size="14">Systems. Terminals. Open source.</text>
+    <text x="25" y="134" fill="#acbfbe" font-size="14">Fast. Secure. Reliable.</text>
     <rect x="24" y="158" width="496" height="130" fill="#0c171c" stroke="#315150"/>
     <rect x="36" y="151" width="122" height="15" fill="#080f13"/>
     <text x="42" y="163" fill="#86f2d5" font-weight="bold"> SYSTEM INFO </text>
@@ -23,21 +23,21 @@
       <text x="38" y="188">OS</text><text x="38" y="210">LANG</text><text x="38" y="232">ENV</text><text x="38" y="254">FOCUS</text><text x="38" y="276">STATUS</text>
     </g>
     <g fill="#dce8e7">
-      <text x="130" y="188">GNU/Linux · CachyOS (Arch)</text>
+      <text x="130" y="188">GNU/Linux / Arch </text>
       <text x="130" y="210">Rust / C++</text>
       <text x="130" y="232">Homelab / Docker / Networking</text>
       <text x="130" y="254">Developer tools &amp; systems programming</text>
-      <text x="130" y="276" fill="#86f2d5">Building and learning in public</text>
+      <text x="130" y="276" fill="#86f2d5">Building and learning...</text>
     </g>
     <rect x="540" y="158" width="336" height="130" fill="#0c171c" stroke="#315150"/>
     <rect x="552" y="151" width="116" height="15" fill="#080f13"/>
-    <text x="558" y="163" fill="#86f2d5" font-weight="bold"> TECH STACK </text>
+    <text x="558" y="163" fill="#86f2d5" font-weight="bold"> THINGS I LIKE </text>
     <g font-size="13">
-      <text x="554" y="190" fill="#edaa78">[rs]</text><text x="600" y="190" fill="#dce8e7">Rust</text>
-      <text x="554" y="212" fill="#86f2d5">[sh]</text><text x="600" y="212" fill="#dce8e7">Linux / Fish</text>
-      <text x="554" y="234" fill="#86f2d5">[ct]</text><text x="600" y="234" fill="#dce8e7">Docker / Git</text>
-      <text x="554" y="256" fill="#86f2d5">[::]</text><text x="600" y="256" fill="#dce8e7">CLI / TUI</text>
-      <text x="554" y="278" fill="#86f2d5">[ip]</text><text x="600" y="278" fill="#dce8e7">SSH / Networks</text>
+      <text x="554" y="190" fill="#edaa78">[◉]</text><text x="600" y="190" fill="#dce8e7">Rust</text>
+      <text x="554" y="212" fill="#86f2d5">[◉]</text><text x="600" y="212" fill="#dce8e7">Linux </text>
+      <text x="554" y="234" fill="#86f2d5">[◉]</text><text x="600" y="234" fill="#dce8e7">Docker </text>
+      <text x="554" y="256" fill="#86f2d5">[◉]</text><text x="600" y="256" fill="#dce8e7">Homelab</text>
+      <text x="554" y="278" fill="#86f2d5">[◉]</text><text x="600" y="278" fill="#dce8e7">SSH / Networks</text>
     </g>
     <rect x="17" y="317" width="10" height="10" fill="#86f2d5"/>
     <text x="35" y="327" fill="#86f2d5">SYSTEM ONLINE</text>
