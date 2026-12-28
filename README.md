@@ -11,6 +11,7 @@
 </div>
 
 - **[TuxShell](https://github.com/SharpNetOps/TuxShell)** — an open-source SSH connection manager.
+- **RepoRadar** — an early-stage terminal dashboard for monitoring GitHub repositories.
 
 
 ## `$ git activity --year`
