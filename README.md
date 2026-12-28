@@ -9,5 +9,5 @@
 </div>
 
 
-[GitHub](https://github.com/SharpNetOps) · [X / @SharpNetOps](https://x.com/SharpNetOps)
+
 
