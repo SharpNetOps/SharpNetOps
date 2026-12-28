@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+  <title id="title">SharpNetOps — UNIX developer console</title>
+  <desc id="desc">Retro terminal profile: Rust, Linux, C++, homelab, networking, open source and developer tools. Original pixel-style Tux and Ferris-inspired mascots.</desc>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#73e8ce" opacity=".045"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="338" fill="#080f13" stroke="#38615e" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="30" fill="#15302f"/>
+  <path d="M2 32H898M2 307H898" stroke="#38615e"/>
+  <g font-family="DejaVu Sans Mono, Liberation Mono, Courier New, monospace" font-size="13">
+    <text x="17" y="21" fill="#b9f8e9" font-weight="bold">SHARPNETOPS / CONSOLE</text>
+    <text x="883" y="21" fill="#9abbb8" text-anchor="end">TTY 01  ::  UTF-8</text>
+    <text x="24" y="57" fill="#64d8bd">sharpnetops@localhost:~$ <tspan fill="#d9e7e4">fastfetch --profile</tspan></text>
+    <text x="24" y="107" fill="#86f2d5" font-size="41" font-weight="bold" letter-spacing="-2">SharpNetOps</text>
+    <rect x="282" y="75" width="20" height="37" fill="#86f2d5" opacity=".9">
+      <animate attributeName="opacity" values=".9;.9;0;0;.9" keyTimes="0;.48;.5;.98;1" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="25" y="134" fill="#acbfbe" font-size="14">Systems. Terminals. Open source.</text>
+    <rect x="24" y="158" width="496" height="130" fill="#0c171c" stroke="#315150"/>
+    <rect x="36" y="151" width="122" height="15" fill="#080f13"/>
+    <text x="42" y="163" fill="#86f2d5" font-weight="bold"> SYSTEM INFO </text>
+    <g fill="#88a4a4">
+      <text x="38" y="188">OS</text><text x="38" y="210">LANG</text><text x="38" y="232">ENV</text><text x="38" y="254">FOCUS</text><text x="38" y="276">STATUS</text>
+    </g>
+    <g fill="#dce8e7">
+      <text x="130" y="188">GNU/Linux · CachyOS (Arch)</text>
+      <text x="130" y="210">Rust / C++</text>
+      <text x="130" y="232">Homelab / Docker / Networking</text>
+      <text x="130" y="254">Developer tools &amp; systems programming</text>
+      <text x="130" y="276" fill="#86f2d5">Building and learning in public</text>
+    </g>
+    <rect x="540" y="158" width="336" height="130" fill="#0c171c" stroke="#315150"/>
+    <rect x="552" y="151" width="116" height="15" fill="#080f13"/>
+    <text x="558" y="163" fill="#86f2d5" font-weight="bold"> TECH STACK </text>
+    <g font-size="13">
+      <text x="554" y="190" fill="#edaa78">[rs]</text><text x="600" y="190" fill="#dce8e7">Rust</text>
+      <text x="554" y="212" fill="#86f2d5">[sh]</text><text x="600" y="212" fill="#dce8e7">Linux / Fish</text>
+      <text x="554" y="234" fill="#86f2d5">[ct]</text><text x="600" y="234" fill="#dce8e7">Docker / Git</text>
+      <text x="554" y="256" fill="#86f2d5">[::]</text><text x="600" y="256" fill="#dce8e7">CLI / TUI</text>
+      <text x="554" y="278" fill="#86f2d5">[ip]</text><text x="600" y="278" fill="#dce8e7">SSH / Networks</text>
+    </g>
+    <rect x="17" y="317" width="10" height="10" fill="#86f2d5"/>
+    <text x="35" y="327" fill="#86f2d5">SYSTEM ONLINE</text>
+    <text x="883" y="327" fill="#88a4a4" text-anchor="end">BUILD / BREAK / LEARN / REPEAT</text>
+  </g>
+  <!-- Hand-drawn pixel-style penguin and crab, not external image files. -->
+  <g transform="translate(650 40) scale(3)" shape-rendering="crispEdges">
+    <path d="M13 1h12v2h5v5h3v11h3v7h4v5h-3v3H3v-3H0v-5h4v-7h3V8h3V3h3z" fill="#38615e"/>
+    <path d="M13 3h12v2h4v6h2v11h4v8H5v-8h4V11h2V5h2z" fill="#070e13"/>
+    <path d="M13 15h14v4h3v11H10V19h3z" fill="#c6dfd8"/>
+    <path d="M12 8h7v8h-7zM21 8h7v8h-7z" fill="#e1eee9"/>
+    <path d="M15 11h3v4h-3zM22 11h3v4h-3z" fill="#091015"/>
+    <path d="M16 15h9v4h-3v2h-4v-2h-2zM5 29h12v4H2v-3h3zM24 29h12v1h3v3H24z" fill="#e3ad62"/>
+  </g>
+  <g transform="translate(791 73) scale(2.1)" shape-rendering="crispEdges">
+    <path d="M11 7h18v2h5v4h3v8h-4v5H7v-5H3v-8h3V9h5z" fill="#d98555"/>
+    <path d="M9 10h22v3h3v7H6v-7h3z" fill="#f3a570"/>
+    <path d="M12 5h4v8h-4zM24 5h4v8h-4z" fill="#f3a570"/>
+    <path d="M11 4h6v6h-6zM23 4h6v6h-6z" fill="#f4eadc"/>
+    <path d="M13 6h2v3h-2zM25 6h2v3h-2z" fill="#12171a"/>
+    <path d="M17 17h6v2h-6z" fill="#783d31"/>
+    <path d="M4 13H0V5h4v4h4V5h4v9H8v5H4zM36 13h4V5h-4v4h-4V5h-4v9h4v5h4zM8 23h3v5H5v-3h3zM15 24h3v5h-3zM22 24h3v5h-3zM29 23h3v2h3v3h-6z" fill="#d98555"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, Liberation Mono, monospace" fill="#88a4a4" font-size="11">
+    <text x="710" y="149" text-anchor="middle">TUX</text><text x="833" y="143" text-anchor="middle">FERRIS</text>
+  </g>
+  <rect x="2" y="33" width="896" height="273" fill="url(#scan)" pointer-events="none"/>
+</svg>

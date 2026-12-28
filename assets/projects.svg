@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" role="img" aria-labelledby="title desc">
+  <title id="title">SharpNetOps project directory</title>
+  <desc id="desc">TuxShell: open-source SSH connection manager under active development. RepoRadar: terminal GitHub repository monitor, early-stage project.</desc>
+  <rect x="1" y="1" width="898" height="220" fill="#080f13" stroke="#38615e" stroke-width="2"/>
+  <path d="M2 32H898" stroke="#38615e"/>
+  <rect x="2" y="2" width="896" height="29" fill="#15302f"/>
+  <g font-family="DejaVu Sans Mono, Liberation Mono, Courier New, monospace" font-size="13">
+    <text x="17" y="21" fill="#b9f8e9" font-weight="bold">PROJECTS / ~/src</text>
+    <text x="883" y="21" fill="#9abbb8" text-anchor="end">2 ENTRIES</text>
+    <text x="24" y="56" fill="#64d8bd">sharpnetops@localhost:~$ <tspan fill="#d9e7e4">ls -la ~/src</tspan></text>
+    <rect x="24" y="73" width="852" height="62" fill="#0c171c" stroke="#315150"/>
+    <path d="M24 73V135" stroke="#86f2d5" stroke-width="4"/>
+    <text x="40" y="94" fill="#86f2d5" font-size="17" font-weight="bold">./TuxShell</text>
+    <text x="40" y="117" fill="#b5c8c6">Open-source SSH connection manager</text>
+    <text x="861" y="94" fill="#86f2d5" text-anchor="end">[ IN DEVELOPMENT ]</text>
+    <rect x="24" y="147" width="852" height="61" fill="#0c171c" stroke="#315150"/>
+    <path d="M24 147V208" stroke="#dea96e" stroke-width="4"/>
+    <text x="40" y="168" fill="#dea96e" font-size="17" font-weight="bold">./RepoRadar</text>
+    <text x="40" y="191" fill="#b5c8c6">Terminal-based GitHub repository monitoring</text>
+    <text x="861" y="168" fill="#dea96e" text-anchor="end">[ EARLY STAGE ]</text>
+  </g>
+</svg>
