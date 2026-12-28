@@ -31,13 +31,13 @@
     </g>
     <rect x="540" y="158" width="336" height="130" fill="#0c171c" stroke="#315150"/>
     <rect x="552" y="151" width="116" height="15" fill="#080f13"/>
-    <text x="558" y="163" fill="#86f2d5" font-weight="bold"> THINGS I LIKE </text>
+    <text x="558" y="163" fill="#86f2d5" font-weight="bold">  TECH INTERESTS </text>
     <g font-size="13">
       <text x="554" y="190" fill="#edaa78">[◉]</text><text x="600" y="190" fill="#dce8e7">Rust</text>
       <text x="554" y="212" fill="#86f2d5">[◉]</text><text x="600" y="212" fill="#dce8e7">Linux </text>
       <text x="554" y="234" fill="#86f2d5">[◉]</text><text x="600" y="234" fill="#dce8e7">Docker </text>
       <text x="554" y="256" fill="#86f2d5">[◉]</text><text x="600" y="256" fill="#dce8e7">Homelab</text>
-      <text x="554" y="278" fill="#86f2d5">[◉]</text><text x="600" y="278" fill="#dce8e7">SSH / Networks</text>
+      <text x="554" y="278" fill="#86f2d5">[◉]</text><text x="600" y="278" fill="#dce8e7">Networks</text>
     </g>
     <rect x="17" y="317" width="10" height="10" fill="#86f2d5"/>
     <text x="35" y="327" fill="#86f2d5">SYSTEM ONLINE</text>
